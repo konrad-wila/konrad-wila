@@ -1,1 +1,1 @@
-Currently on placement at Northrop Grummman while studying my bachelor's in Software Engineering. Previously worked at S&P Global's FRA (Financial Riak Analytics) cloud team. Skilled and certified in both AWS and Azure clouds.
+Currently on placement at Northrop Grummman while studying my bachelor's in Software Engineering. Previously worked at S&P Global's FRA (Financial Risk Analytics) cloud team. Skilled and certified in both AWS and Azure clouds.
